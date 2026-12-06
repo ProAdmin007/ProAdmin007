@@ -54,14 +54,14 @@
 <!-- PROJECTS:START -->
 | Project | Wat is het |
 |---|---|
+| [unigear-3d](https://github.com/ProAdmin007/unigear-3d) | Interactive ABB UniGear ZS1-style switchgear: rotatable 3D model with current flow, VD4 breaker cutaway and IED protection trip sequence |
+| [maikit](https://github.com/ProAdmin007/maikit) | Guardrails for AI coding agents (Claude Code, Codex, Cursor, Copilot): keep AI-generated code maintainable with a checked AGENTS.md, spec-driven development, ADRs, architecture tests and quality gates in hooks, pre-commit and CI. |
 | [Registratie-app](https://github.com/ProAdmin007/Registratie-app) | Mobiele webapp: QR-codes scannen, locatie registreren, CSV mailen. Geen installatie, data blijft op het toestel. |
 | [Open-EM4](https://github.com/ProAdmin007/Open-EM4) | Free open-source emergency-services RTS in your browser (TypeScript + Phaser 4). Command fire brigade, ambulance, police & tow trucks in a living city. Emergency 4 inspired. Hulpdienstenspel / brandweer spel. |
 | [eu-techcompass](https://github.com/ProAdmin007/eu-techcompass) | EU Tech Compass: evidence-based guide to European IT & cybersecurity procurement and digital sovereignty, with a sourced database of European tech companies |
 | [carpool-webapp](https://github.com/ProAdmin007/carpool-webapp) | Simpele Nederlandstalige carpoolplanner (Flask + SQLite) die eerlijk bijhoudt wie er moet rijden |
 | [linkedin-saved-posts-exporter](https://github.com/ProAdmin007/linkedin-saved-posts-exporter) | Chrome extension to export your saved LinkedIn posts to CSV or JSON — free, open source, 100% local, no servers. |
 | [Poland-Energy-Attack-Visualizer-2025-2026](https://github.com/ProAdmin007/Poland-Energy-Attack-Visualizer-2025-2026) | Interactive, source-grounded reconstruction of the 29 Dec 2025 cyberattacks on the Polish energy sector (wind/solar farms, CHP plants) - attack-path graphs, timeline and filters, built from CERT Polska's public reports. FastAPI + vanilla JS + D3. |
-| [Groningen050Parkeren-Live](https://github.com/ProAdmin007/Groningen050Parkeren-Live) | Parkeren in Groningen: live kaart met vrije parkeerplaatsen in parkeergarages en P+R-terreinen (Forum, Damsterdiep, Boterdiep, Q-Park, Kardinge, Haren …), met trendanalyse. Open data, React + Leaflet. |
-| [nederlandse-geldstromen](https://github.com/ProAdmin007/nederlandse-geldstromen) | Interactieve kaart: hoeveel geld stroomt er vanuit Nederland naar andere landen, en andersom? Op basis van CBS-cijfers. |
 <!-- PROJECTS:END -->
 
 ## 📊 GitHub stats
